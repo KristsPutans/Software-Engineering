@@ -21,6 +21,7 @@ class Deadline:
     description: str
     next_step: str
     source_url: str
+    last_checked: date = None        # FR-04 / FR-11
 
 
 def deadline_status(due, today):
@@ -71,3 +72,17 @@ def check_report(text):
     if CONTACT_PATTERN.search(cleaned):
         return False, "Personal details are not needed - please remove them."
     return True, "Thank you - this will be checked within 24 hours."
+
+
+REQUIRED_FIELDS = ("title", "due", "category", "description", "next_step", "source_url")
+
+
+def validate_deadline(deadline, term_start, term_end):
+    """UC-06 step 3: returns a list of problems; an empty list means it may be published."""
+    problems = [f"{deadline.title or '(no title)'}: missing {name}"
+                for name in REQUIRED_FIELDS if not getattr(deadline, name)]
+    if deadline.category and deadline.category not in CATEGORIES:
+        problems.append(f"{deadline.title}: unknown category {deadline.category}")
+    if deadline.due and not (term_start <= deadline.due <= term_end):
+        problems.append(f"{deadline.title}: date outside the term")
+    return problems

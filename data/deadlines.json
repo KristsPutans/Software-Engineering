@@ -1,0 +1,12 @@
+{
+  "term": "Fall 2026",
+  "term_start": "2026-09-01",
+  "term_end": "2026-12-20",
+  "deadlines": [
+    {"title": "Last day to add a course", "due": "2026-09-11", "category": "registration", "description": "Final day to join a class this term", "next_step": "Check your timetable shows the course", "source_url": "https://example.edu/registrar/dates", "last_checked": "2026-09-07"},
+    {"title": "Tuition reimbursement form", "due": "2026-09-14", "category": "reimbursement", "description": "Send your employer's form to get tuition paid back", "next_step": "Keep a copy for your employer", "source_url": "https://example.edu/bursar/reimbursement", "last_checked": "2026-09-07"},
+    {"title": "Aid renewal", "due": "2026-10-23", "category": "aid", "description": "Renew your financial aid for next year", "next_step": "Keep the confirmation email", "source_url": "https://example.edu/aid/renewal", "last_checked": "2026-10-19"},
+    {"title": "Spring registration opens", "due": "2026-11-09", "category": "registration", "description": "First day you can enrol in spring classes", "next_step": "Enrol in evening sections first", "source_url": "https://example.edu/registrar/dates", "last_checked": "2026-10-19"},
+    {"title": "Send grades to employer", "due": "2026-12-18", "category": "reimbursement", "description": "Give your employer this term's grade report", "next_step": "Ask HR when the payment arrives", "source_url": "https://example.edu/bursar/reimbursement", "last_checked": "2026-10-19"}
+  ]
+}
